@@ -1,4 +1,4 @@
 interface:
   display_name: "Human Text Skill"
   short_description: "Оценка и редактура естественного текста"
-  default_prompt: "Используй $human-text-skill: оцени текст по шкале 0–100, отредактируй и проверь результат."
+  default_prompt: "Используй $human-text-skill full: оцени и отредактируй текст, сохрани смысл и голос; продолжай применять скилл к текстам этого чата."
